@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830479264490",
+    "project_id": "store-app-573fd",
+    "storage_bucket": "store-app-573fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830479264490:android:41f8f5f1c760670f5bc593",
+        "android_client_info": {
+          "package_name": "com.example.edgardo_store_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDikbocXvorOsonwYKjPIiWBthhLn75S08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
